@@ -1,0 +1,23 @@
+### Logs RSSI
+#### Node 2 Configuration
+*.loRaNodes[2].**.initialX = 900m
+*.loRaNodes[2].**.initialY = 600m
+*.loRaNodes[2].**.initialLoRaSF = 10
+*.loRaNodes[2].**.initialLoRaBW = 125 kHz
+*.loRaNodes[2].**.initialLoRaTP = 14dBm
+*.loRaNodes[2].**.initialLoRaCR = 4/5
+*.loRaNodes[2].**.infoFromDisplayString = false
+*.loRaNodes[2].**.evaluateADRInNode = true
+#### Estimated Location of Node
+INFO: Processing packet from node 2 with sequence number 1
+Research Project Report, Maryam Ghaem Panah
+28
+INFO: RSSI Values from Gateways:
+Gateway: 10.0.0.3, RSSI: -125.76 dBm
+Gateway: 10.0.0.4, RSSI: -130.12 dBm
+Gateway: 10.0.0.5, RSSI: -128.45 dBm
+INFO: Number of RSSI values: 3
+INFO: Forwarding packet with RSSI to network server from address
+(900, 600) with RSSI: -125.76 dBm,→
+INFO: Estimated Position of Node 2: (920, 590)
+
