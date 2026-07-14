@@ -21,3 +21,26 @@ INFO: Forwarding packet with RSSI to network server from address
 (900, 600) with RSSI: -125.76 dBm,→
 INFO: Estimated Position of Node 2: (920, 590)
 
+**************************************************************************
+
+### Logs for TDoA
+#### Node 2 Configuration
+*.loRaNodes[2].**.initialX = 900m
+*.loRaNodes[2].**.initialY = 600m
+*.loRaNodes[2].**.initialLoRaSF = 9
+*.loRaNodes[2].**.initialLoRaBW = 250 kHz
+*.loRaNodes[2].**.initialLoRaTP = 15dBm
+*.loRaNodes[2].**.initialLoRaCR = 4/6
+*.loRaNodes[2].**.infoFromDisplayString = false
+*.loRaNodes[2].**.evaluateADRInNode = true
+#### Estimated Location of Node
+INFO: Processing packet from node 2 with sequence number 2
+INFO: TDoA Values from Gateways:
+Gateway: 10.0.0.3, TDoA: 12.34 μs
+Gateway: 10.0.0.4, TDoA: 18.76 μs
+Gateway: 10.0.0.5, TDoA: 15.2 μs
+INFO: Number of TDoA values: 3
+INFO: Forwarding packet with TDoA data to network server from
+address (900, 600) with estimated time differences,→
+INFO: Final chosen gateway for packet: 10.0.0.3 with TDoA: 12.34
+μs and estimated position: (910, 610)
